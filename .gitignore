@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+venv/
+dataset/
+*.h5
+temp_video.mp4
+.vscode/
